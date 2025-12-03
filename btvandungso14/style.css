@@ -1,0 +1,99 @@
+
+:root {
+  --main-color: #F47B2C;
+  --secondary-color: #D3D6D8;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--secondary-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+#form-content {
+  width: 90%;
+  max-width: 400px;
+  background: #fff;
+  padding: 25px 30px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h2 {
+  font-size: 1rem;      
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.active {
+  color: var(--main-color);
+}
+
+.inactive {
+  color: #666;
+}
+
+.underline-hover:hover {
+  text-decoration: underline;
+}
+
+#avatar {
+  width: 120px;
+  margin: 20px 0;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid var(--secondary-color);
+  border-radius: 6px;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: var(--main-color);
+  color: #fff;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+  background: #d46822;
+}
+
+#form-footer {
+  margin-top: 15px;
+}
+
+#form-footer a {
+  color: var(--main-color);
+  font-size: 0.9rem;
+}
+
+.fade-in {
+  animation: fadeIn 1s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
